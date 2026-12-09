@@ -1,6 +1,6 @@
 body {
     color:  rgb(255, 255, 255);
-    background: linear-gradient(135deg, #0d025f, #2c1698, #2707c7);
+    background: linear-gradient(135deg, #060125, #18076c, #1a0489);
     font-family: "DM Sans", sans-serif;
     font-optical-sizing: auto;
 }
@@ -88,4 +88,43 @@ header nav a {
 }
 hr {
     color: white;
+}
+
+#Completed {
+    padding: 0px 30px;
+    background-color: #0D025F;
+    border-radius: 15px;
+    width: 120px;
+    height: 110px;
+    border: 2px solid white;
+}
+
+#Remaining {
+    padding: 0px 30px;
+    background-color: #0D025F;
+    border-radius: 15px;
+    width: 120px;
+    height: 110px;
+    border: 2px solid white;
+}
+
+#Streak {
+    padding: 0px 30px;
+    background-color: #0D025F;
+    border-radius: 15px;
+    width: 120px;
+    height: 110px;
+    border: 2px solid white;
+}
+
+#completedNum {
+    text-shadow: 0 0 15px rgb(171, 35, 255);
+}
+
+#remainingNum {
+    text-shadow: 0 0 15px rgb(171, 35, 255);
+}
+
+#streakNum {
+    text-shadow: 0 0 15px rgb(171, 35, 255);
 }
