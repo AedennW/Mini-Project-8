@@ -1,23 +1,20 @@
 body {
-    color:  rgb(0, 0, 0);
-    background-color: #ffffff;
+    color:  rgb(255, 255, 255);
+    background: linear-gradient(135deg, #0d025f, #2c1698, #2707c7);
     font-family: "DM Sans", sans-serif;
     font-optical-sizing: auto;
 }
 
-header h1 {
-}
 
 header img {
-    width: 30px;
-    filter: brightness(0) invert(1);
+    width: 50px;
 }
 
 header {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 50px;
+    gap: 15px;
 }
 
 header nav {
@@ -32,14 +29,60 @@ transform: scale(1.2);
 header nav a {
     color: white;
     text-decoration: none;
-    background-color: rgb(55, 32, 160);
+    background-color: rgb(6, 15, 55);
     padding: 10px 20px;
     border-radius: 25px;
     transition: transform 0.3s ease;
+    border: 2px solid white;
 }
 
 .brand {
     display: flex;
     align-items: center;
     gap: 5px;
+     font-size: 15px;
+}
+
+#Dashboard {
+    display: flex;
+    gap: 20px;
+}
+
+#op {
+    padding: 0.004px 15px;
+    background-color: #0d025f;
+    border-radius: 15px;
+    width: 350px;
+    height: 100px;
+    border: 2px solid white;
+}
+
+#op h3 {
+    text-decoration: underline;
+}
+
+#progressBar {
+    background-color: white;
+    color: white;
+    height: 15px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px blue;
+}
+
+#progressFill {
+    width: 150px;
+    height: 15px;
+    border-radius: 15px;
+    background-color: #0346ff;
+    transition: width 0.5s ease-in-out;
+}
+
+#ant {
+    padding: 0px 30px;
+    background-color: #0D025F;
+    border-radius: 15px;
+    width: 640px;
+    height: 100px;
+    border: 2px solid white;
 }
