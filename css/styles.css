@@ -1,0 +1,45 @@
+body {
+    color:  rgb(0, 0, 0);
+    background-color: #ffffff;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+header h1 {
+}
+
+header img {
+    width: 30px;
+    filter: brightness(0) invert(1);
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+
+header nav {
+display: flex;
+gap: 15px;
+}
+
+header nav a:hover {
+transform: scale(1.2);
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    background-color: rgb(55, 32, 160);
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: transform 0.3s ease;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
